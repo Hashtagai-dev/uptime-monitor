@@ -1,0 +1,25 @@
+{
+  "name": "uptime-monitor",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Uptime monitoring and status pages like Uptime Kuma or Better Stack: HTTP, keyword, TCP, ping, DNS, SSL and heartbeat monitors from several regions, incidents confirmed before alerting, alerts by email, Slack, SMS and webhooks, maintenance windows, response time charts and public status pages. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL",
+    "Node.js check runners"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in louislam/uptime-kuma, Gatus, Upptime, Better Stack and Atlassian Statuspage docs, and the Google SRE book chapters on alerting (no code copied)"
+}
